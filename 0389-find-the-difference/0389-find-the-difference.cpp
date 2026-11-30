@@ -1,18 +1,13 @@
 class Solution {
 public:
     char findTheDifference(string s, string t) {
-        unordered_map<char, int> mpp;
-        for (char i:t) {
-            mpp[i]++;
+        int bit=0;
+        for (char i:s) {
+            bit^=i;
         }
-        for (char j:s) {
-            mpp[j]--;
+        for (char j:t) {
+            bit^=j;        
         }
-        for (auto it:mpp) {
-            if (it.second>0) {
-                return it.first;
-            }
-        }
-        return '-1';
+        return bit;
     }
 }; 
