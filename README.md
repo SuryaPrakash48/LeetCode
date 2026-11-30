@@ -8,6 +8,7 @@ My solns
 | ------- |
 | [0344-reverse-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/SuryaPrakash48/LeetCode/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/SuryaPrakash48/LeetCode/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/SuryaPrakash48/LeetCode/tree/master/0412-fizz-buzz) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaPrakash48/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -172,6 +173,7 @@ My solns
 | [0217-contains-duplicate](https://github.com/SuryaPrakash48/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/SuryaPrakash48/LeetCode/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SuryaPrakash48/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2784-check-if-array-is-good](https://github.com/SuryaPrakash48/LeetCode/tree/master/2784-check-if-array-is-good) |
 ## Sorting
@@ -182,6 +184,7 @@ My solns
 | [0169-majority-element](https://github.com/SuryaPrakash48/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/SuryaPrakash48/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SuryaPrakash48/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2706-buy-two-chocolates](https://github.com/SuryaPrakash48/LeetCode/tree/master/2706-buy-two-chocolates) |
@@ -221,6 +224,7 @@ My solns
 | [0191-number-of-1-bits](https://github.com/SuryaPrakash48/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/SuryaPrakash48/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [1009-complement-of-base-10-integer](https://github.com/SuryaPrakash48/LeetCode/tree/master/1009-complement-of-base-10-integer) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SuryaPrakash48/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 ## Geometry
