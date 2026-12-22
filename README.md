@@ -17,6 +17,7 @@ My solns
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaPrakash48/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SuryaPrakash48/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3498-reverse-degree-of-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SuryaPrakash48/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
@@ -191,6 +192,7 @@ My solns
 | [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SuryaPrakash48/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2784-check-if-array-is-good](https://github.com/SuryaPrakash48/LeetCode/tree/master/2784-check-if-array-is-good) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SuryaPrakash48/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/SuryaPrakash48/LeetCode/tree/master/3731-find-missing-elements) |
 ## Sorting
@@ -206,6 +208,7 @@ My solns
 | [2089-find-target-indices-after-sorting-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2706-buy-two-chocolates](https://github.com/SuryaPrakash48/LeetCode/tree/master/2706-buy-two-chocolates) |
 | [2784-check-if-array-is-good](https://github.com/SuryaPrakash48/LeetCode/tree/master/2784-check-if-array-is-good) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/SuryaPrakash48/LeetCode/tree/master/3731-find-missing-elements) |
 ## Counting
 |  |
@@ -213,6 +216,7 @@ My solns
 | [0169-majority-element](https://github.com/SuryaPrakash48/LeetCode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/SuryaPrakash48/LeetCode/tree/master/0383-ransom-note) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SuryaPrakash48/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -223,6 +227,7 @@ My solns
 | [0011-container-with-most-water](https://github.com/SuryaPrakash48/LeetCode/tree/master/0011-container-with-most-water) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2706-buy-two-chocolates](https://github.com/SuryaPrakash48/LeetCode/tree/master/2706-buy-two-chocolates) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
 | ------- |
