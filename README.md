@@ -137,6 +137,7 @@ My solns
 | [0836-rectangle-overlap](https://github.com/SuryaPrakash48/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/SuryaPrakash48/LeetCode/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SuryaPrakash48/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1323-maximum-69-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/1323-maximum-69-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/SuryaPrakash48/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/SuryaPrakash48/LeetCode/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SuryaPrakash48/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -232,6 +233,7 @@ My solns
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/SuryaPrakash48/LeetCode/tree/master/0011-container-with-most-water) |
+| [1323-maximum-69-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/1323-maximum-69-number) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2706-buy-two-chocolates](https://github.com/SuryaPrakash48/LeetCode/tree/master/2706-buy-two-chocolates) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
