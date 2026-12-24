@@ -89,6 +89,7 @@ My solns
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SuryaPrakash48/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/SuryaPrakash48/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/SuryaPrakash48/LeetCode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -130,6 +131,7 @@ My solns
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/SuryaPrakash48/LeetCode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/SuryaPrakash48/LeetCode/tree/master/0319-bulb-switcher) |
+| [0367-valid-perfect-square](https://github.com/SuryaPrakash48/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/SuryaPrakash48/LeetCode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0509-fibonacci-number) |
