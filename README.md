@@ -129,6 +129,7 @@ My solns
 | [0258-add-digits](https://github.com/SuryaPrakash48/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/SuryaPrakash48/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/SuryaPrakash48/LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/SuryaPrakash48/LeetCode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0509-fibonacci-number) |
@@ -238,6 +239,7 @@ My solns
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/SuryaPrakash48/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/SuryaPrakash48/LeetCode/tree/master/0319-bulb-switcher) |
 ## Nim Game
 |  |
 | ------- |
