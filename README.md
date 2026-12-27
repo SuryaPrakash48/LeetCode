@@ -12,6 +12,7 @@ My solns
 | [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/SuryaPrakash48/LeetCode/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/SuryaPrakash48/LeetCode/tree/master/0412-fizz-buzz) |
+| [0567-permutation-in-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0567-permutation-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaPrakash48/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaPrakash48/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -118,6 +119,7 @@ My solns
 | [0283-move-zeroes](https://github.com/SuryaPrakash48/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/SuryaPrakash48/LeetCode/tree/master/0392-is-subsequence) |
+| [0567-permutation-in-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0567-permutation-in-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SuryaPrakash48/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SuryaPrakash48/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/3940-limit-occurrences-in-sorted-array) |
@@ -203,6 +205,7 @@ My solns
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/SuryaPrakash48/LeetCode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
+| [0567-permutation-in-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0567-permutation-in-string) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SuryaPrakash48/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2784-check-if-array-is-good](https://github.com/SuryaPrakash48/LeetCode/tree/master/2784-check-if-array-is-good) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -331,4 +334,8 @@ My solns
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
