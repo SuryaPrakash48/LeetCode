@@ -9,6 +9,7 @@ My solns
 | [0125-valid-palindrome](https://github.com/SuryaPrakash48/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/SuryaPrakash48/LeetCode/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/SuryaPrakash48/LeetCode/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/SuryaPrakash48/LeetCode/tree/master/0412-fizz-buzz) |
@@ -210,6 +211,7 @@ My solns
 | [0217-contains-duplicate](https://github.com/SuryaPrakash48/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/SuryaPrakash48/LeetCode/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [0567-permutation-in-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0567-permutation-in-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -244,6 +246,7 @@ My solns
 | ------- |
 | [0169-majority-element](https://github.com/SuryaPrakash48/LeetCode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/SuryaPrakash48/LeetCode/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SuryaPrakash48/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/SuryaPrakash48/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
@@ -349,4 +352,8 @@ My solns
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0567-permutation-in-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
