@@ -100,6 +100,7 @@ My solns
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SuryaPrakash48/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/SuryaPrakash48/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/SuryaPrakash48/LeetCode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/SuryaPrakash48/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/SuryaPrakash48/LeetCode/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -359,4 +360,8 @@ My solns
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SuryaPrakash48/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
