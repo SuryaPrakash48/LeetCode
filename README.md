@@ -81,6 +81,7 @@ My solns
 | [2706-buy-two-chocolates](https://github.com/SuryaPrakash48/LeetCode/tree/master/2706-buy-two-chocolates) |
 | [2784-check-if-array-is-good](https://github.com/SuryaPrakash48/LeetCode/tree/master/2784-check-if-array-is-good) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SuryaPrakash48/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3708-longest-fibonacci-subarray](https://github.com/SuryaPrakash48/LeetCode/tree/master/3708-longest-fibonacci-subarray) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SuryaPrakash48/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/SuryaPrakash48/LeetCode/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SuryaPrakash48/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
