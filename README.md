@@ -15,6 +15,7 @@ My solns
 | [0412-fizz-buzz](https://github.com/SuryaPrakash48/LeetCode/tree/master/0412-fizz-buzz) |
 | [0567-permutation-in-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0567-permutation-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaPrakash48/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/SuryaPrakash48/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaPrakash48/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -218,6 +219,7 @@ My solns
 | [0387-first-unique-character-in-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/SuryaPrakash48/LeetCode/tree/master/0389-find-the-difference) |
 | [0567-permutation-in-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/0567-permutation-in-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SuryaPrakash48/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SuryaPrakash48/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SuryaPrakash48/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/SuryaPrakash48/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
