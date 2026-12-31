@@ -17,7 +17,9 @@ public:
             if (fib[st]<=k) {
                 k-=fib[st];
                 count++;
-                
+                if (k==0) {
+                    break;
+                }
             } 
         }
         return count;
